@@ -4,11 +4,19 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Campis</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header>
       <!-- On cree une liste pour declarer les differents onglets de notre navbar -->
-      <nav>
+      <nav class="navbar">
+        <h1>Renault - Clio Campus</h1>
         <ul>
           <li><a href="#about">About</a></li>
           <li><a href="#work">Work</a></li>
@@ -19,11 +27,12 @@
     </header>
 
     <main>
-      <h1>Clio Campus</h1>
-      <p>La clio campus: un melange entre luxe et modernite</p>
-
-      <!-- On lie une image de la clio campus comme demonstration -->
-      <img src="19709_HD__A989912F.jpg" width="400" alt="Clio Campus" />
+      <div class="debut">
+        <h1>Clio Campus</h1>
+        <!-- On lie une image de la clio campus comme demonstration -->
+        <img src="19709_HD__A989912F.jpg" width="400" alt="Clio Campus" />
+        <p>La clio campus: un melange entre luxe et modernite</p>
+      </div>
 
       <section id="about">
         <!-- On donne un breve description de clio campus -->
