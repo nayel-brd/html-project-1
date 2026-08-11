@@ -3,20 +3,30 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <title>Campis</title>
+
+    <!-- Connexion aux polices Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Utilisation de la police Roboto -->
     <link
       href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
     />
+
+    <!-- Lien vers le fichier CSS -->
     <link rel="stylesheet" href="styles.css" />
   </head>
+
   <body>
+    <!-- Header contenant la barre de navigation -->
     <header>
-      <!-- On cree une liste pour declarer les differents onglets de notre navbar -->
       <nav class="navbar">
         <h1>Renault - Clio Campus</h1>
+
+        <!-- Liste des liens permettant de naviguer entre les sections -->
         <ul>
           <li><a href="#about">About</a></li>
           <li><a href="#work">Work</a></li>
@@ -26,17 +36,22 @@
       </nav>
     </header>
 
+    <!-- Contenu principal de la page -->
     <main>
+      <!-- Section d'introduction avec le titre, l'image et une courte description -->
       <div class="debut">
         <h1>Clio Campus</h1>
-        <!-- On lie une image de la clio campus comme demonstration -->
+
+        <!-- Image représentant la Renault Clio Campus -->
         <img src="19709_HD__A989912F.jpg" width="400" alt="Clio Campus" />
-        <p>La clio campus: un melange entre luxe et modernite</p>
+
+        <p>La Clio Campus : un mélange entre luxe et modernité</p>
       </div>
 
+      <!-- Section présentant une description générale de la voiture -->
       <section id="about">
-        <!-- On donne un breve description de clio campus -->
         <h2>About :</h2>
+
         <p>
           La <b>Renault Clio Campus</b> est une citadine emblématique connue
           pour sa fiabilité, sa faible consommation et sa grande polyvalence.
@@ -48,30 +63,38 @@
         </p>
       </section>
 
+      <!-- Section présentant les principales qualités de la Clio Campus -->
       <section id="work">
-        <!-- On cite les differentes qualite de la clio campus -->
         <h2>Work :</h2>
+
+        <!-- Liste ordonnée des différents avantages de la voiture -->
         <ol>
           <li>
-            <b>Fiabilité reconnue : </b>moteur robuste et mécanique simple.
+            <b>Fiabilité reconnue :</b> moteur robuste et mécanique simple.
           </li>
+
           <li>
-            <b>Consommation économique : </b>idéale pour les trajets quotidiens.
+            <b>Consommation économique :</b> idéale pour les trajets quotidiens.
           </li>
+
           <li>
-            <b>Maniabilité en ville : </b>format compact et conduite facile.
+            <b>Maniabilité en ville :</b> format compact et conduite facile.
           </li>
-          <li><b>Confort pratique : </b>intérieur fonctionnel et agréable.</li>
+
+          <li><b>Confort pratique :</b> intérieur fonctionnel et agréable.</li>
+
           <li>
-            <b>Entretien accessible : </b>pièces disponibles et coûts
+            <b>Entretien accessible :</b> pièces disponibles et coûts
             raisonnables.
           </li>
         </ol>
       </section>
 
+      <!-- Section contenant un tableau avec les principales informations -->
       <section id="resume">
-        <!-- On cree un tableau qui indique differents details de la clio campus -->
         <h2>Resume :</h2>
+
+        <!-- Tableau présentant les caractéristiques de la voiture -->
         <table border="1">
           <tr>
             <th>Elements</th>
@@ -79,7 +102,7 @@
           </tr>
 
           <tr>
-            <td>Modéle</td>
+            <td>Modèle</td>
             <td>Renault Clio Campus</td>
           </tr>
 
@@ -105,18 +128,67 @@
         </table>
       </section>
 
+      <!-- Section de contact contenant les informations et le formulaire -->
       <section id="contact">
-        <!-- On cite les contacts -->
         <h2>Contact :</h2>
+
+        <!-- Informations de contact -->
         <ul>
-          <li><b>Téléphone : </b>+213 612345678</li>
-          <li><b>Email : </b>clio.campus@gmail.com</li>
-          <li><b>Adresse : </b>Renault Store Alger</li>
-          <li><b>Site Web : </b>www.renault-cliocampus.com</li>
+          <li><b>Téléphone :</b> +213 612345678</li>
+          <li><b>Email :</b> clio.campus@gmail.com</li>
+          <li><b>Adresse :</b> Renault Store Alger</li>
+          <li><b>Site Web :</b> www.renault-cliocampus.com</li>
         </ul>
+
+        <!-- Formulaire permettant à l'utilisateur d'envoyer un message -->
+        <h3>Contactez-nous</h3>
+
+        <form>
+          <!-- Champ pour saisir le nom de l'utilisateur -->
+          <label for="name">Nom :</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Entrez votre nom"
+            required
+          />
+
+          <br /><br />
+
+          <!-- Champ pour saisir l'adresse email -->
+          <label for="email">Email :</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Entrez votre email"
+            required
+          />
+
+          <br /><br />
+
+          <!-- Zone permettant d'écrire un message -->
+          <label for="message">Message :</label>
+          <br />
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            cols="40"
+            placeholder="Écrivez votre message"
+            required
+          ></textarea>
+
+          <br /><br />
+
+          <!-- Bouton permettant d'envoyer le formulaire -->
+          <button type="submit">Envoyer</button>
+        </form>
       </section>
     </main>
 
+    <!-- Pied de page contenant les informations finales -->
     <footer>
       <p><b>Clio Campus Showcase</b></p>
       <p><b>La citadine qui allie fiabilité, confort et économie.</b></p>
